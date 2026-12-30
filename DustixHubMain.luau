@@ -1,6 +1,12 @@
 -- DustixHub Exploit GUI
-local PlayerGui = game:GetService("CoreGui")
+local CoreGui = game:GetService("CoreGui")
 local TweenService = game:GetService("TweenService")
+
+function CoreGuiAdd(gui)
+	repeat wait() until pcall(function()
+		gui.Parent = CoreGui
+	end)
+end
 
 -- Color palette
 local Colors = {
@@ -31,7 +37,8 @@ local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.Name = "DustixHub"
 ScreenGui.ResetOnSpawn = false
 ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
-ScreenGui.Parent = PlayerGui
+CoreGuiAdd(ScreenGui)
+ScreenGui.Enabled = true
 
 -- Main Frame
 local MainFrame = Instance.new("Frame")
