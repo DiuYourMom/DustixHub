@@ -155,7 +155,7 @@ do
 	DUST_Passcheck.Name = "Dustix_раssсhесk"
 	DUST_Passcheck.ScreenInsets = Enum.ScreenInsets.DeviceSafeInsets
 	DUST_Passcheck.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
-	TestGuiAdd(DUST_Passcheck)
+	CoreGuiAdd(DUST_Passcheck)
 	DUST_Passcheck.Enabled = true
 	
 	INTRO.BorderSizePixel = 0
