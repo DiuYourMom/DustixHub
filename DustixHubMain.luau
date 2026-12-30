@@ -1,5 +1,5 @@
 -- DustixHub Exploit GUI
-local PlayerGui = game:GetService("PlayerGui")
+local PlayerGui = game:GetService("CoreGui")
 local TweenService = game:GetService("TweenService")
 
 -- Color palette
