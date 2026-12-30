@@ -381,6 +381,6 @@ aboutDesc.Text = "Premium exploit suite for Roblox"
 aboutDesc.TextColor3 = Colors.TextSecondary
 aboutDesc.TextSize = 12
 aboutDesc.Font = Enum.Font.Gotham
-end
 aboutDesc.TextXAlignment = Enum.TextXAlignment.Left
 aboutDesc.Parent = aboutFrame
+end
