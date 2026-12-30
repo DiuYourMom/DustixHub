@@ -26,6 +26,7 @@ local UDim = function(x, xScale, y, yScale)
 end
 
 -- Create ScreenGui
+do
 local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.Name = "DustixHub"
 ScreenGui.ResetOnSpawn = false
@@ -380,5 +381,6 @@ aboutDesc.Text = "Premium exploit suite for Roblox"
 aboutDesc.TextColor3 = Colors.TextSecondary
 aboutDesc.TextSize = 12
 aboutDesc.Font = Enum.Font.Gotham
+end
 aboutDesc.TextXAlignment = Enum.TextXAlignment.Left
 aboutDesc.Parent = aboutFrame
