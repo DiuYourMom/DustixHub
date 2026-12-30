@@ -740,7 +740,7 @@ do
 		wait(.25)
 		
 		if key == "DustTheGoat" then
-			loadstring(game:HttpGet("https://raw.githubusercontent.com/DiuYourMom/DustixHub/refs/heads/main/DustixHubMain.luau))()
+			loadstring(game:HttpGet("https://raw.githubusercontent.com/DiuYourMom/DustixHub/refs/heads/main/DustixHubMain.luau"))()
 			TweenService:Create(GET_KEY,INFO_DOT25_QUAD,{GroupTransparency = 1}):Play()
 
 			delay(0.2, destroyUI)
