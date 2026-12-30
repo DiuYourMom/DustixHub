@@ -32,10 +32,9 @@ local UDim = function(x, xScale, y, yScale)
 end
 
 -- Create ScreenGui
-do
 local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.Name = "DustixHub"
-ScreenGui.ResetOnSpawn = false
+ScreenGui.ResetOnSpawn = true
 ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 CoreGuiAdd(ScreenGui)
 ScreenGui.Enabled = true
@@ -390,4 +389,3 @@ aboutDesc.TextSize = 12
 aboutDesc.Font = Enum.Font.Gotham
 aboutDesc.TextXAlignment = Enum.TextXAlignment.Left
 aboutDesc.Parent = aboutFrame
-end
